@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechShop — Інтернет-магазин</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <a href="#" class="logo">Tech<span>Shop</span></a>
+      <button id="cart-toggle-btn" class="cart-btn">
+        Кошик (<span id="cart-count">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Каталог товарів</h1>
+
+    <div id="loader" class="loader">Завантаження товарів із сервера...</div>
+
+    <section id="products-grid" class="products-grid"></section>
+  </main>
+  <div id="cart-modal" class="modal hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Ваш кошик</h2>
+        <button id="close-cart-btn" class="close-btn">&times;</button>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="modal-footer">
+        <p class="total-price">Разом: $<span id="cart-total">0.00</span></p>
+        <button id="clear-cart-btn" class="btn-secondary">Очистити</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
